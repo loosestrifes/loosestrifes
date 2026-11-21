@@ -13,7 +13,7 @@
       <img src="https://github.com/loosestrifes/images/blob/main/image_2026-10-14_164849451-Photoroom.png?raw=true" width="175" height="175"> <img src="https://github.com/loosestrifes/images/blob/main/image_2026-10-14_165927389-Photoroom.png?raw=true" width="75" height="75">
     </p>
 <p align="center">
-              . —      Locke / V (or Vi) / Gyro    — . 
+              . —      Locke / Vi (or V) / Gyro    — . 
     <p align="center">
     pick one or use them all idc <3
 </p>
