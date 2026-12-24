@@ -26,7 +26,7 @@ __⟡__
 <p align="center">
 // JJBA: SBR + FFVII + PHM + HSR + OTHER STUFF
   
-  ‼️8:11 FANS UNDER THE AGE OF 18 PLEASE KINDLY DNI . YOU SHOULD NOT BE ENGAGING WITH THIS MEDIA IN THE FIRST PLACE .‼️
+  ‼️8:11 FANS UNDER THE AGE OF 18 PLEASE KINDLY DNI . YOU SHOULD NOT BE ENGAGING WITH THIS MEDIA IN THE FIRST PLACE.‼️
 
 <p align="right">
 <img src="https://github.com/loosestrifes/images/blob/main/image_2026-10-14_165846530-Photoroom.png?raw=true" width="75" height="75"> <img src="https://github.com/loosestrifes/images/blob/main/image_2026-10-14_165157465-Photoroom.png?raw=true" width="150" height="150">
